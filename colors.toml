@@ -1,17 +1,17 @@
 mode = "dark"
 
 accent = "#9A8E7A"
-selection = "#2B2925"
-muted = "#6B6965"
+selection = "#2E2B25"
+muted = "#73706A"
 
-background = "#0C0C0B"
-dark_background = "#070707"
+background = "#0E0E0C"
+dark_background = "#080807"
 darker_background = "#000000"
-lighter_background = "#1A1917"
+lighter_background = "#1C1B18"
 
 foreground = "#F0EEEA"
-dark_foreground = "#6B6965"
-light_foreground = "#C9C4BB"
+dark_foreground = "#918D85"
+light_foreground = "#CCC7BE"
 bright_foreground = "#FFFFFF"
 
 red = "#E8694A"
@@ -32,10 +32,10 @@ bright_magenta = "#DABFCE"
 
 
 hyprland_active_border = "rgba(9a8e7aee) rgba(8ecec1ee) 45deg"
-hyprland_inactive_border = "rgba(2b2925aa)"
+hyprland_inactive_border = "rgba(2e2b25aa)"
 
 # ANSI aliases
-color0 = "#0C0C0B"
+color0 = "#0E0E0C"
 color1 = "#E8694A"
 color2 = "#B4CF86"
 color3 = "#E1E55A"
@@ -43,7 +43,7 @@ color4 = "#93A9BF"
 color5 = "#C6A3B7"
 color6 = "#8ECEC1"
 color7 = "#F0EEEA"
-color8 = "#6B6965"
+color8 = "#73706A"
 color9 = "#F08A70"
 color10 = "#CBE0A8"
 color11 = "#ECEF8C"

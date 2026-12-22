@@ -6,66 +6,60 @@ Ink-black, quiet and warm. A dark theme for [Omarchy](https://omarchy.org).
 
 ## Install
 
-Clone and link it, so the whole theme loads — including the rounded window
-corners in [`hyprland.lua`](hyprland.lua):
-
-```bash
-git clone https://github.com/dainichiro/omarchy-artiql-theme.git ~/.local/share/omarchy-themes/artiql
-ln -sT ~/.local/share/omarchy-themes/artiql ~/.config/omarchy/themes/artiql
-omarchy theme set artiql
-```
-
-Update later with `git -C ~/.local/share/omarchy-themes/artiql pull`.
-
-<details>
-<summary>Colours only</summary>
-
 ```bash
 omarchy theme install https://github.com/dainichiro/omarchy-artiql-theme
 ```
 
-Omarchy skips every `.lua` in a theme installed this way, so windows keep
-their square corners. Everything else — colours, backgrounds, unlock screen —
-is the same.
-
-</details>
-
 A light counterpart is available as
 [Artiql Light](https://github.com/dainichiro/omarchy-artiql-light-theme).
 
-### Window corners
+### Optional: rounded window corners
 
-`rounding = 8` keeps edges crisp; `rounding_power = 3` eases each straight
-edge into the curve instead of meeting a circular arc.
-
-### Boot unlock screen
+Omarchy themes only ship colours and media (`omarchy theme install` ignores Lua
+for safety). You can turn on rounded corners globally with:
 
 ```bash
-omarchy plymouth set by theme artiql
+omarchy hyprland corners rounded
 ```
 
-![Unlock screen](preview-unlock.png)
+Or, for restrained squircle corners matching the Artiql wordmark and loop,
+keep corners on the default (`omarchy hyprland corners theme`) and add this to
+`~/.config/hypr/looknfeel.lua`:
+
+```lua
+hl.config({
+  decoration = {
+    rounding = 8,
+    rounding_power = 3,
+  },
+})
+```
 
 ## Backgrounds
 
-Every mark sits well inside the frame, so the bar can live on any edge.
+The dot-matrix mark (`04-dots`) sits inside the central safe area so the bar
+can live on any edge, while `01-loop` bleeds softly across the full frame.
 
 | | |
 |---|---|
-| `01-signature` | A small signature in the lower right |
-| `02-loop` | The loop, enlarged into a faint line drawing |
-| `03-field` | Soft fields of teal, orange and lime — no logo |
+| `01-loop` | The loop drawn in warm stone on softly lit ink |
+| `02-amber` | Airy champagne light, warm gold and brushed stone with fine grain — no logo |
+| `03-field` | Soft atmospheric fields of teal, orange and lime — no logo |
 | `04-dots` | The logo as a dot matrix, echoing Omarchy's own |
 
 ## Palette
 
 | Role | Colour |
 |---|---|
-| `background` | `#0C0C0B` |
+| `background` | `#0E0E0C` |
+| `lighter_background` | `#1C1B18` |
+| `dark_background` | `#080807` |
+| `darker_background` | `#000000` |
 | `foreground` | `#F0EEEA` |
+| `dark_foreground` | `#918D85` |
+| `muted` | `#73706A` |
 | `accent` | `#9A8E7A` |
-| `muted` | `#6B6965` |
-| `selection` | `#2B2925` |
+| `selection` | `#2E2B25` |
 | `red` | `#E8694A` |
 | `orange` | `#FF7D06` |
 | `yellow` | `#E1E55A` |
@@ -83,6 +77,6 @@ practice, made by people at [Artiql](https://artiql.jp).
 
 ## License
 
-Theme configuration is MIT licensed. The Artiql name, logo and the images
-derived from them are not covered by the MIT license — see
-[BRAND-ASSETS.md](BRAND-ASSETS.md).
+Theme configuration and non-logo wallpapers (`02-amber.jpg`, `03-field.jpg`)
+are MIT licensed. The Artiql name, logo and the images derived from them are
+covered by [BRAND-ASSETS.md](BRAND-ASSETS.md).
